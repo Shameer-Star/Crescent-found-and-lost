@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crescent College Lost & Found Portal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+}
+
+header{
+background:#003366;
+color:white;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+.hero{
+height:85vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1500&q=80');
+background-size:cover;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+margin-top:20px;
+font-size:20px;
+}
+
+.buttons{
+margin-top:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#ff9800;
+color:white;
+text-decoration:none;
+border-radius:8px;
+margin:10px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#ff5722;
+transform:scale(1.05);
+}
+
+.stats{
+padding:60px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.card h2{
+color:#003366;
+font-size:40px;
+}
+
+.about{
+padding:70px 8%;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.about h2{
+margin-bottom:20px;
+color:#003366;
+}
+
+.features{
+padding:60px 8%;
+background:#eef4ff;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.feature{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+footer{
+background:#003366;
+color:white;
+padding:25px;
+text-align:center;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+🎓 Crescent Lost & Found
+
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Report Lost</a>
+<a href="#">Report Found</a>
+<a href="#">Track</a>
+<a href="#">Admin</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Crescent College Lost & Found Portal</h1>
+
+<p>
+Helping students recover their belongings quickly and securely.
+</p>
+
+<div class="buttons">
+
+<a href="#" class="btn">Report Lost Item</a>
+
+<a href="#" class="btn">Report Found Item</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="card">
+
+<h2 id="lost">0</h2>
+
+<p>Lost Complaints</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="found">0</h2>
+
+<p>Found Items</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="returned">0</h2>
+
+<p>Returned Successfully</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="users">0</h2>
+
+<p>Registered Users</p>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80">
+
+<div>
+
+<h2>About Portal</h2>
+
+<p>
+
+This portal helps students and staff report lost or found items within Crescent College.
+
+Students can upload proof images, describe their belongings, track complaint status and receive notifications once their belongings are found.
+
+Security staff can verify complaints and return items securely.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<h2 align="center">Portal Features</h2>
+
+<div class="feature-grid">
+
+<div class="feature">
+
+<h3>📷 Image Upload</h3>
+
+<p>Upload proof images of lost items.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🔍 Track Complaint</h3>
+
+<p>Track complaint status using Complaint ID.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>👮 Admin Dashboard</h3>
+
+<p>Security staff manage complaints efficiently.</p>
+
+</div>
+
+<div class="feature">
+
+<h3>📱 Responsive</h3>
+
+<p>Works perfectly on Desktop, Tablet and Mobile.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 B.S. Abdur Rahman Crescent Institute of Science & Technology
+
+</footer>
+
+<script>
+
+function animate(id,end){
+
+let count=0;
+
+let speed=Math.ceil(end/80);
+
+let x=setInterval(()=>{
+
+count+=speed;
+
+if(count>=end){
+
+count=end;
+
+clearInterval(x);
+
+}
+
+document.getElementById(id).innerHTML=count;
+
+},20);
+
+}
+
+animate("lost",236);
+
+animate("found",142);
+
+animate("returned",118);
+
+animate("users",1250);
+
+</script>
+
+</body>
+</html>
